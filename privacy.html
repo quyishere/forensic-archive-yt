@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — The Forensic Archive YT</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background: Canvas;
+      color: CanvasText;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    header {
+      border-bottom: 1px solid color-mix(in srgb, CanvasText 15%, transparent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: color-mix(in srgb, CanvasText 65%, transparent);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.2rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    a {
+      color: LinkText;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    code {
+      font-size: 0.92em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: color-mix(in srgb, CanvasText 8%, transparent);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid color-mix(in srgb, CanvasText 15%, transparent);
+      font-size: 0.9rem;
+      color: color-mix(in srgb, CanvasText 65%, transparent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">The Forensic Archive YT (<code>forensic-archive-yt</code>) &middot; Last updated: December 31, 2026</p>
+      <nav aria-label="Site navigation">
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        <strong>The Forensic Archive YT</strong> is a private, single-user desktop application used exclusively
+        by the owner of <a href="https://www.youtube.com/@ForensicArchiveDoc">The Forensic Archive</a>
+        (<code>@ForensicArchiveDoc</code>) to upload content and review channel analytics. It is not open to
+        third-party users or the general public.
+      </p>
+
+      <h2>2. Google APIs &amp; Data Accessed</h2>
+      <p>This application connects directly to Google APIs using OAuth 2.0 with the following scopes:</p>
+      <ul>
+        <li>
+          <strong>YouTube Data API v3</strong>:
+          <ul>
+            <li><code>https://www.googleapis.com/auth/youtube.upload</code> — upload videos and Shorts to the authorized channel.</li>
+            <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — set video metadata, scheduling status, and thumbnails on the authorized channel.</li>
+            <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — read channel profile details, upload lists, and video statistics.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>YouTube Analytics API</strong>:
+          <ul>
+            <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code> — retrieve read-only channel and video analytics reports.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>3. Local Storage &amp; No Third-Party Sharing</h2>
+      <p>
+        All OAuth credentials, refresh tokens, and exported analytics reports are stored strictly on the
+        channel owner's local computer. This application operates no remote backend servers, runs no analytics
+        trackers or advertising, and never sells, rents, transfers, or shares Google user data with any third party.
+      </p>
+
+      <h2>4. Google API Services User Data Policy</h2>
+      <p>
+        The Forensic Archive YT's use and transfer to any other app of information received from Google APIs
+        adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>5. Revoking Access &amp; Deleting Data</h2>
+      <p>
+        You can revoke this application's access to your Google account at any time from your
+        <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.
+        To remove all locally stored data, delete the local OAuth token files (<code>youtube_token.json</code>
+        and <code>analytics_token.json</code>) and any exported analytics files from your computer.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For questions about this privacy policy, please reach out via the channel at
+        <a href="https://www.youtube.com/@ForensicArchiveDoc">youtube.com/@ForensicArchiveDoc</a>
+        or through the repository at
+        <a href="https://github.com/quyishere/forensic-archive-yt">github.com/quyishere/forensic-archive-yt</a>.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        <a href="./">Back to Home</a> &middot; <a href="./terms.html">Terms of Service</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
